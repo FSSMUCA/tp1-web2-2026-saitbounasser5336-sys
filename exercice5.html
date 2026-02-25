@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center;color: #da2d2d;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;background-color: yellow;">Exercice 5 :</h1>
+    <h1>Ma fiche de présentation :</h1>
+<p id="nomComplet">...</p>
+<p id="age">...</p>
+<p id="ville">...</p>
+<p id="presentation">...</p>
+<script>
+    let prenom = "Salah eddine";
+    let nom = "Ait bounasser";
+    let age = 20;
+    let ville = "Marrakech"
+    document.getElementById("nomComplet").innerHTML=nom +" "+ prenom;
+    document.getElementById("age").innerHTML=age;
+    document.getElementById("ville").innerHTML=ville;
+    document.getElementById("presentation").innerHTML=`Je m'appelle ${prenom} ${nom}, j'ai ${age} ans et j'habite à ${ville}.`;
+    document.title = `Fiche de ${prenom}`
+</script>
+</body>
+</html>

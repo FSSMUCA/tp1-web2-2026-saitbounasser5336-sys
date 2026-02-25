@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+        <h1 style="text-align: center;color: #da2d2d;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;background-color: yellow;">Exercice 4 :</h1>
+    <script>
+        let prenom = window.prompt("quel est votre prenom ?");
+        let age =  Number(window.prompt("quel est votre age ?"));
+        let annenaissance = 2025 - age;
+        window.alert(`Bonjour ${prenom} ! Vous etes né(e) vers ${annenaissance}.`);
+        let conf = window.confirm("Afficher dans la console ?");
+        if(conf==true) {
+            console.log(`Prenom : ${prenom}\nâge : ${age}\nAnne de naissance : ${annenaissance}`);
+        }
+    </script>
+</body>
+</html>
