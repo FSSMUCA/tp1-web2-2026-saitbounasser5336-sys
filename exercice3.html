@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center;color: #da2d2d;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;background-color: yellow;">Exercice 3 :</h1>
+    <br>
+    <div style="text-align: center;">
+    <p>entrer une valeur de votre chois : </p>
+    <br>
+    <input id="val" type="number" required>
+    <button id="butt">click</button>
+    </div>
+    <script>
+        document.getElementById("butt").addEventListener("click", function() {
+        const taux_tva = 0.20;
+        let prixht =  Number(document.getElementById("val").value);
+        let prixttc = prixht + (taux_tva*prixht);
+        console.log(`Prix HT = ${prixht.toFixed(2)} | TVA (20%) = ${taux_tva*prixht.toFixed(2)} | Prix TTc = ${prixttc.toFixed(2)}`);
+    })
+
+    // Quand en change taux_tva le prixttc change  
+    </script>
+</body>
+</html>

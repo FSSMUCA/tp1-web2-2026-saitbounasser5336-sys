@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+        <h1 style="text-align: center;color: #da2d2d;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;background-color: yellow;">Exercice 7 :</h1>
+    <h1> Calculatrice de cercle :</h1>
+<div id="rayon"></div>
+<div id="perimetre"></div>
+<div id="surface"></div>
+<script>
+    let pi = Math.PI;
+    let rayon = Number(window.prompt("entrer la valeur de rayon de cercle"));
+    let perimetre = 2*rayon*pi;
+    let surface = pi*rayon*rayon
+    document.getElementById("rayon").innerHTML= `le rayon = ${rayon} cm`;
+    document.getElementById("perimetre").innerHTML= `le perimetre = ${perimetre.toFixed(2)} cm`;
+    document.getElementById("surface").innerHTML= `la surface = ${surface.toFixed(2)} cm²`;
+</script>
+</body>
+</html>
